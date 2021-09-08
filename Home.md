@@ -4,10 +4,10 @@
 meaning
 
 - id 
-- meaning (text) 
+- meaning - varchar(500) 
 - created 
 - word_id 
 - author_id 
 - [source]
 - [relation]
-- [context] (text)
+- [context] - text
