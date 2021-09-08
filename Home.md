@@ -3,11 +3,11 @@
 
 meaning
 
-- id
-- meaning
-- created
-- word_id
-- author_id
+- id PK
+- meaning (text) NOT NULL
+- created NOT NULL
+- word_id NOT NULL
+- author_id NOT NULL
 - source
 - relation
-- context
+- context (text)
